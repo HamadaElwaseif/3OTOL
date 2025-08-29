@@ -1,0 +1,757 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.page1 {
+    width: 100%;
+    height: 100vh;
+}
+
+.page1 nav {
+    width: 100%;
+    position: absolute;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-around;
+    z-index: 100;
+
+}
+
+.page1 nav .logo {
+    width: 174.16px;
+    height: 40px;
+    margin: 20px;
+
+}
+
+img {
+    width: 100%;
+    height: 100%;
+}
+
+nav ul {
+    margin: 0 0 0 400px;
+    list-style: none;
+    display: flex;
+}
+
+nav ul li a {
+    display: block;
+    position: relative;
+    width: 471;
+    height: 25;
+    text-decoration: none;
+    color: black;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 20px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    font-family: "Familjen Grotesk", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    margin: 0 20px;
+
+
+}
+
+button {
+    border: none;
+    outline: none;
+    font-family: "Familjen Grotesk", sans-serif;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 20px;
+    color: aliceblue;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-transform: uppercase;
+    padding: 12px 36px;
+    background: linear-gradient(90deg, #00D1FF 0%, #1A83FF 100%);
+    border-radius: 100px;
+    cursor: pointer;
+}
+
+.page1 main {
+    position: relative;
+    width: 100%;
+    height: 100%;
+}
+
+.circle {
+    justify-content: center;
+    align-items: center;
+    transform: translatey(30%);
+    margin: 0 auto;
+    width: 500px;
+    height: 500px;
+    border: 5px solid transparent;
+    background: linear-gradient(white, white)padding-box, linear-gradient(180deg, #4DFBFB 0%, #788EFF 100%)border-box;
+    border-radius: 50%;
+}
+
+.page1 main .texts {
+    position: absolute;
+    top: 200px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+}
+
+.page1 .texts h1 {
+
+    padding: 0 250px;
+    font-family: "Familjen Grotesk", sans-serif;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 84.5px;
+
+    line-height: 100px;
+    letter-spacing: 2%;
+    text-align: center;
+
+
+}
+
+.page1 .texts p {
+    padding: 5px 560px;
+
+
+    font-family: Familjen Grotesk;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 25px;
+
+    line-height: 100%;
+    letter-spacing: 2%;
+    text-align: center;
+
+}
+
+.page1 .texts button {
+    border: none;
+    outline: none;
+    font-family: "Familjen Grotesk", sans-serif;
+    font-weight: 400;
+    font-style: SemiBold;
+    font-size: 20px;
+    color: aliceblue;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-transform: uppercase;
+    padding: 12px 36px;
+    background: linear-gradient(90deg, #00D1FF 0%, #1A83FF 100%);
+    border-radius: 100px;
+    margin: 20px;
+    cursor: pointer;
+
+}
+
+.page1 .bottles {
+    width: 100%;
+    display: flex;
+
+    align-items: center;
+}
+
+.page1 .bottle .back {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    width: 160px;
+    height: 160px;
+    opacity: 1;
+    border-radius: 414.58px;
+    background: linear-gradient(180deg, #4DFBFB 0%, #788EFF 100%);
+    z-index: -1;
+
+}
+
+.page1 .b1 img {
+
+    z-index: 6;
+    width: 70px;
+    height: 120px;
+
+    opacity: 1;
+    position: relative;
+    top: 20px;
+    left: 60%;
+
+}
+
+.page1 .b2 img {
+
+    z-index: 6;
+    width: 70px;
+    height: 120px;
+
+    opacity: 1;
+    position: relative;
+    top: 20px;
+    left: 60%;
+
+}
+
+.page1 .b2 {
+    position: relative;
+    margin: 0 60%;
+}
+
+.b1 {
+    position: relative;
+    margin: 0 10%;
+}
+
+.page2 {
+    width: 100%;
+    height: 100vh;
+}
+
+.page2 .main {
+    width: 100%;
+    height: 100%;
+}
+
+.page2 .images {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    display: flex;
+
+    overflow: hidden;
+}
+
+.page2 .images .bott {
+    position: absolute;
+    margin: 0 auto;
+
+    opacity: 1;
+    bottom: -10px;
+    top: 233px;
+    left: 699px;
+
+}
+
+.page3 {
+    width: 100%;
+    height: 160vh;
+}
+
+.page3 .container {
+    width: 80%;
+    margin: 0 auto;
+}
+
+.page3 .top {
+
+    padding: 10px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.page3 .top h1 {
+    font-family: Familjen Grotesk;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 50px;
+
+
+}
+
+.page3 .top p {
+    font-family: Familjen Grotesk;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 20px;
+    line-height: 45px;
+    letter-spacing: 0%;
+
+}
+
+.page3 .cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, auto);
+    gap: 0 80px;
+    width: 100.9%;
+    height: 573px;
+
+}
+
+.page3 .card {
+
+    width: 350px;
+    height: 480px;
+}
+
+.page3 .card .img {
+    width: 350px;
+    height: 350px;
+    border-radius: 24px;
+
+}
+
+.page3 .card p {
+    font-family: Familjen Grotesk;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 32px;
+    padding: 10px 0;
+
+}
+
+.page4 {
+    width: 100%;
+    height: 100vh;
+    background: url("images/13264384_5195021\ 1.png") no-repeat center/cover;
+}
+
+.page4 .cotent {
+    margin: 0 auto;
+    width: 90%;
+    display: flex;
+    flex-wrap: wrap;
+    color: rgb(255, 255, 255);
+}
+
+.page4 .left {
+    width: 50%;
+    padding: 50px 0;
+}
+
+.page4 .left h1 {
+
+    font-family: Familjen Grotesk;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 60px;
+    line-height: 100%;
+    letter-spacing: 0%;
+
+}
+
+.page4 .left h3 {
+    font-family: Familjen Grotesk;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 24px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    padding: 15px 0;
+
+}
+
+.page4 .left p {
+    font-family: Familjen Grotesk;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 20px;
+    width: 650px;
+    height: 256px;
+    line-height: 32px;
+    letter-spacing: 0%;
+    padding: 15px 0;
+}
+
+.page4 .left button {
+    margin-top: 50px;
+}
+
+.page4 .right {
+    width: 50%;
+    padding: 50px 0;
+}
+
+.page4 .cards {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 30px 0;
+    padding: 0 80px;
+}
+
+.page4 .right .card {
+    display: flex;
+    align-items: center;
+
+    height: 128px;
+    opacity: 1;
+    gap: 10px;
+    border-radius: 24px;
+    border-width: 1px;
+    padding: 24px;
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.3) 0%, rgba(0, 0, 0, 0.1) 100%, rgba(255, 255, 255, 0.2) 100%);
+    border: 1px solid #FFFFFF;
+    backdrop-filter: blur(20px);
+    box-shadow: 0px 8px 20px 0px #00000033;
+
+}
+
+.page4 .card h1 {
+    font-family: Familjen Grotesk;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 60px;
+    leading-trim: NONE;
+    line-height: 100%;
+    letter-spacing: 0%;
+
+}
+
+.page4 .card h2 {
+    font-family: Familjen Grotesk;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 32px;
+    line-height: 100%;
+    letter-spacing: 0%;
+
+}
+
+.page4 .c1 {
+
+    width: 386px;
+}
+
+.page4 .c2 {
+    width: 463px;
+}
+
+.page4 .c3 {
+    width: 393px;
+}
+
+.page4 .c4 {
+    width: 431px;
+}
+
+
+
+.page5 {
+    width: 100%;
+    height: 100vh;
+    font-family: sans-serif;
+    background-color: #c0c5c7;
+    padding: 80px 95px;
+}
+
+.faq {
+
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(1, auto);
+    grid-template-rows: repeat(3, 1fr);
+    gap: 10px;
+}
+
+.page5 .card {
+    background: white;
+    border-bottom: 1px solid #eee;
+    padding: 40px 30px;
+    position: relative;
+    transition: 0.3s;
+}
+
+.page5 .card input {
+    display: none;
+}
+
+.page5 .card-label {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+}
+
+.number {
+    font-size: 45px;
+    font-weight: 700;
+    color: #b0b0b0;
+    width: 50px;
+}
+
+.question {
+    font-family: Familjen Grotesk;
+    font-weight: 700;
+    font-size: 32px;
+    line-height: 120%;
+    vertical-align: middle;
+    padding-left: 20px;
+    flex: 1;
+
+}
+
+.icon {
+    font-size: 24px;
+    background: #f2f4f6;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    text-align: center;
+    line-height: 30px;
+    transition: all 0.3s ease;
+}
+
+.answer {
+    max-height: 0;
+    overflow: hidden;
+    padding-left: 80px;
+    color: #666;
+    transition: max-height 0.4s ease, margin 0.4s ease;
+    font-family: Familjen Grotesk;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 20px;
+    line-height: 140%;
+    letter-spacing: 0px;
+
+}
+
+input:checked~.answer {
+    max-height: 200px;
+    margin-top: 10px;
+}
+
+input:checked+.card-label .icon {
+    background: linear-gradient(to right, #00c6ff, #0072ff);
+    color: #fff;
+}
+
+input:checked+.card-label .icon::before {
+    content: "×";
+}
+
+.icon::before {
+    content: "+";
+    display: inline-block;
+}
+
+.page5 .faq .card:first-child {
+
+    border-top-left-radius: 24px;
+    border-top-right-radius: 24px;
+}
+
+.page5 .faq .card:last-child {
+    border-bottom-right-radius: 24px;
+    border-bottom-left-radius: 24px;
+
+}
+
+.contact {
+    width: 100%;
+    height: 100vh;
+    padding-top: 30px;
+}
+
+.contact .content {
+    margin: 0 auto;
+    width: 1320px;
+    height: 636px;
+    opacity: 1;
+    border-radius: 18.7px;
+    background: linear-gradient(90deg, rgba(32, 31, 31, 0.8) 0%, #201F1F 100%);
+    color: rgba(255, 255, 255, 1);
+
+    display: flex;
+
+}
+
+.contact .left {
+    width: 50%;
+}
+
+.contact .right {
+    width: 50%;
+
+    padding: 90px 90px 90px 0;
+}
+
+.contact .form-box {
+    width: 100%;
+    align-items: baseline;
+    display: flex;
+    flex-direction: column;
+}
+
+.contact form {
+    width: 100%;
+    align-items: baseline;
+    text-align: start;
+    display: flex;
+    flex-direction: column;
+}
+
+.contact .form-box h2 {
+    font-family: Familjen Grotesk;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 40px;
+    line-height: 100%;
+    letter-spacing: 3%;
+
+}
+
+.contact .form-box p {
+
+    font-family: Familjen Grotesk;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 14px;
+    line-height: 150%;
+    letter-spacing: 3%;
+    color: rgba(255, 255, 255, 1);
+    padding: 12px 220px 12px 0;
+
+
+}
+
+.contact .form-box p a {
+
+    text-decoration: none;
+    color: rgba(255, 255, 255, 1);
+}
+
+.contact form input,
+textarea {
+    width: 537px;
+    height: 53px;
+    opacity: 1;
+    top: 263px;
+    left: 671px;
+    padding-top: 17.18px;
+    padding-right: 27.49px;
+    padding-bottom: 17.18px;
+    padding-left: 27.49px;
+    border-radius: 5.15px;
+    border-width: 0.86px;
+    border: 0.86px solid rgba(141, 141, 141, 1);
+    background: #343333;
+    color: #ffffff;
+
+
+}
+
+.contact form textarea {
+    height: 80px;
+}
+
+.contact form label {
+    font-family: Familjen Grotesk;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 14px;
+    line-height: 150%;
+    letter-spacing: 3%;
+    padding: 10px 0;
+
+}
+
+.contact .form-box button {
+    margin: 26px 0;
+}
+
+footer {
+    width: 100%;
+    height: 256px;
+}
+
+.footer-top {
+    align-items: center;
+    text-align: center;
+    display: flex;
+    background: #201F1F;
+
+}
+
+.footer-top .logo {
+    width: 217.69805908203125px;
+    height: 50px;
+
+    margin: 40px 0 0 96px;
+
+}
+
+.footer-top ul {
+    margin: 0 0 0 600px;
+    list-style: none;
+    display: flex;
+}
+
+.footer-top ul li a {
+    display: block;
+    position: relative;
+    width: 471;
+    height: 25;
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 20px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    font-family: "Familjen Grotesk", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    margin: 0 20px;
+
+
+}
+
+.footer-buttom {
+    display: flex;
+    background: #201F1F;
+    padding: 45px 0 45px 90px;
+    align-items: center;
+    text-align: center;
+    
+}
+
+.footer-buttom .social {
+    align-items: center;
+    list-style: none;
+    display: flex;
+}
+
+.footer-buttom .social li {
+    width: 34.5px;
+    height: 34.5px;
+    opacity: 1;
+    border-radius: 75px;
+    margin: 10px;
+}
+
+
+.footer-buttom .links {
+    align-items: center;
+    margin: 0 0 0 577px;
+    list-style: none;
+    display: flex;
+}
+
+.footer-buttom .links li a {
+    display: block;
+    position: relative;
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 20px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    font-family: "Familjen Grotesk", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    margin: 0 20px;
+}
